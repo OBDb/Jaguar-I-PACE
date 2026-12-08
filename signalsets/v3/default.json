@@ -28,6 +28,10 @@
   "signals": [
     {"id": "IPACE_TP_RL", "path": "Tires", "fmt": { "len": 16, "max": 899.79, "mul": 0.01373, "unit": "bars" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
   ]},
+{ "hdr": "751", "dbg": true, "cmd": {"22": "207A"}, "freq": 15,
+  "signals": [
+    {"id": "IPACE_SPARE_TIRE_P", "path": "Tires", "fmt": { "len": 16, "max": 89949, "mul": 1372549, "div": 1000000, "unit": "kilopascal" }, "name": "Spare tire pressure"}
+  ]},
 { "hdr": "751", "cmd": {"22": "2A0A"}, "freq": 15, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "IPACE_TT_FL", "path": "Tires", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"}
@@ -83,6 +87,14 @@
 { "hdr": "7E4", "cmd": {"22": "DD09"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2024 },
   "signals": [
     {"id": "IPACE_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle Speed", "suggestedMetric": "speed"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4905"}, "freq": 5,
+  "signals": [
+    {"id": "IPACE_BATTERY_T_MAX", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Battery temperature, maximum"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4906"}, "freq": 5,
+  "signals": [
+    {"id": "IPACE_BATTERY_T_MIN", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Battery temperature, minimum"}
   ]},
 { "hdr": "7E5", "cmd": {"22": "FD37"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
