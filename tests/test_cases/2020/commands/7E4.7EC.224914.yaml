@@ -1,0 +1,9 @@
+# Synthetic ISO-TP frames for decoder testing only. Model year is a test context.
+command_id: 7E4.7EC.224914
+test_cases:
+- expected_values:
+    IPACE_SOC_MAX: 84.52
+  response: 7EC056249142104
+- expected_values:
+    IPACE_SOC_MAX: 100
+  response: 7EC056249142710

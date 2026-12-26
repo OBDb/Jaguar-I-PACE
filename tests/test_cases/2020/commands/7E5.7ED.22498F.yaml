@@ -1,0 +1,21 @@
+# Synthetic ISO-TP frames for decoder testing only. Model year is a test context.
+command_id: 7E5.7ED.22498F
+test_cases:
+- expected_values:
+    IPACE_AC_INPUT_V: 0
+  response: 7ED0562498F0000
+- expected_values:
+    IPACE_AC_INPUT_V: 112.328125
+  response: 7ED0562498F382A
+- expected_values:
+    IPACE_AC_INPUT_V: 236.953125
+  response: 7ED0562498F767A
+- expected_values:
+    IPACE_AC_INPUT_V: 237.1015625
+  response: 7ED0562498F768D
+- expected_values:
+    IPACE_AC_INPUT_V: 238.390625
+  response: 7ED0562498F7732
+- expected_values:
+    IPACE_AC_INPUT_V: 242.1875
+  response: 7ED0562498F7918

@@ -1,0 +1,18 @@
+# Synthetic ISO-TP frames for decoder testing only. Model year is a test context.
+command_id: 7E4.7EC.224913
+test_cases:
+- expected_values:
+    IPACE_HVB_REGEN_LIMIT: 0
+  response: 7EC056249130000
+- expected_values:
+    IPACE_HVB_REGEN_LIMIT: 9.5
+  response: 7EC0562491303B6
+- expected_values:
+    IPACE_HVB_REGEN_LIMIT: 46
+  response: 7EC0562491311F8
+- expected_values:
+    IPACE_HVB_REGEN_LIMIT: 106
+  response: 7EC056249132968
+- expected_values:
+    IPACE_HVB_REGEN_LIMIT: 150
+  response: 7EC056249133A98
