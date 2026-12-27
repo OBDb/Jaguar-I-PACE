@@ -96,17 +96,17 @@
   "signals": [
     {"id": "IPACE_BATTERY_T_MIN", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Battery temperature, minimum"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4911"}, "freq": 60,
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4911"}, "freq": 5,
   "signals": [
-    {"id": "IPACE_SOC_MIN", "path": "Battery", "fmt": { "len": 16, "max": 100.01, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "State of charge, estimated minimum"}
+    {"id": "IPACE_SOC_MIN", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 100, "nullmax": 100.1, "unit": "percent" }, "name": "State of charge, minimum"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4913"}, "freq": 30,
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4913"}, "freq": 5,
   "signals": [
-    {"id": "IPACE_HVB_REGEN_LIMIT", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 655.35, "unit": "kilowatts" }, "name": "Regenerative power limit, estimated"}
+    {"id": "IPACE_HVB_REGEN_LIMIT", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "nullmax": 655, "unit": "kilowatts" }, "name": "Regenerative power limit"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4914"}, "freq": 60,
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4914"}, "freq": 5,
   "signals": [
-    {"id": "IPACE_SOC_MAX", "path": "Battery", "fmt": { "len": 16, "max": 100.01, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "State of charge, estimated maximum"}
+    {"id": "IPACE_SOC_MAX", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 100, "nullmax": 100.1, "unit": "percent" }, "name": "State of charge, maximum"}
   ]},
 { "hdr": "7E5", "cmd": {"22": "FD37"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
@@ -126,9 +126,9 @@
         }}
     }
   ]},
-{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "498F"}, "freq": 30,
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "498F"}, "freq": 5,
   "signals": [
-    {"id": "IPACE_AC_INPUT_V", "path": "Battery", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "nullmax": 511.9921875, "unit": "volts" }, "name": "AC input voltage, estimated"}
+    {"id": "IPACE_AC_INPUT_V", "path": "Battery", "fmt": { "len": 16, "max": 511, "div": 128, "nullmax": 511, "unit": "volts" }, "name": "Charger input voltage"}
   ]}
 ]
 }
