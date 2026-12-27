@@ -96,6 +96,18 @@
   "signals": [
     {"id": "IPACE_BATTERY_T_MIN", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Battery temperature, minimum"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4911"}, "freq": 5,
+  "signals": [
+    {"id": "IPACE_SOC_MIN", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 100, "nullmax": 100.1, "unit": "percent" }, "name": "State of charge, minimum"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4913"}, "freq": 5,
+  "signals": [
+    {"id": "IPACE_HVB_REGEN_LIMIT", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "nullmax": 655, "unit": "kilowatts" }, "name": "Regenerative power limit"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4914"}, "freq": 5,
+  "signals": [
+    {"id": "IPACE_SOC_MAX", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 100, "nullmax": 100.1, "unit": "percent" }, "name": "State of charge, maximum"}
+  ]},
 { "hdr": "7E5", "cmd": {"22": "FD37"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "IPACE_CHG_STATE", "path": "Battery", "name": "Charging state", "fmt": {"bix": 8, "len": 8, "map": {
@@ -113,6 +125,10 @@
           "10": { "description": "Waiting",      "value": "WAITING" }
         }}
     }
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "498F"}, "freq": 5,
+  "signals": [
+    {"id": "IPACE_AC_INPUT_V", "path": "Battery", "fmt": { "len": 16, "max": 511, "div": 128, "nullmax": 511, "unit": "volts" }, "name": "Charger input voltage"}
   ]}
 ]
 }
