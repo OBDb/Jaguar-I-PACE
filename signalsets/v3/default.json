@@ -96,6 +96,10 @@
   "signals": [
     {"id": "IPACE_BATTERY_T_MIN", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Battery temperature, minimum"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "490A"}, "freq": 30,
+  "signals": [
+    {"id": "IPACE_22490A_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw reply 22490A, byte 1"}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4911"}, "freq": 5,
   "signals": [
     {"id": "IPACE_SOC_MIN", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 100, "nullmax": 100.1, "unit": "percent" }, "name": "State of charge, minimum"}
